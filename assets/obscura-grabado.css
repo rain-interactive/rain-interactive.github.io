@@ -21,7 +21,7 @@ body :is(.card .n,.card .cta){border-color:#858585!important;color:#ddd!importan
 body .card .n{background:#121212!important}
 body img:not(.sigil):not([src*="emblema-ritual"]):not(.obscura-logo):not(.obscura-portal-hero-logo){filter:grayscale(1) contrast(1.16)!important}
 body :is(.obscura-logo,.obscura-portal-hero-logo,.sigil,img[src*="emblema-ritual"]){filter:grayscale(1) contrast(1.1)!important}
-body .card-ophiusa .thumb{background-color:#151515!important;background-image:var(--grain)!important}
+body .card-ophiusa .thumb{background:#000!important;background-image:none!important}
 body .card-ophiusa .thumb img{background:transparent!important;max-height:88px!important}
 body :is(.thumb,.artwork-original){border-color:#777!important}
 body :is(.card .thumb,.card .artwork-original) img{border-radius:0!important}
