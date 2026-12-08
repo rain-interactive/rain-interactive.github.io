@@ -1,0 +1,56 @@
+/* OBSCURA CORPORATION — edition in charcoal ink, 2026-12-08.
+   Presentation only; original photographs and application code are unchanged. */
+:root{
+ --bg:#101010;--fg:#e5e5e5;--muted:#ababab;--mint:#dedede;--red:#c7c7c7;--line:#575757;
+ --ink:#101010;--paper:#e5e5e5;--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.10' filter='url(%23n)'/%3E%3C/svg%3E");
+ color-scheme:dark;
+ /* A root filter also neutralizes colors in inline illustrations and labels. */
+ filter:grayscale(1);
+}
+html body,html body.obscura-portal-section{background-color:var(--ink)!important;background-image:var(--grain)!important;color:var(--paper)!important}
+body.obscura-portal-section>header,body.obscura-portal-section>main,body.obscura-portal-section>footer,body.catalog-page header{background-color:var(--ink)!important;background-image:var(--grain)!important;color:var(--paper)!important}
+body :is(h1,h2,h3,h4,h5,h6),body.obscura-portal-section :is(h1,h2,h3,h4,h5,h6,.section-head h2,.brand,.kicker){background-image:none!important;-webkit-text-fill-color:currentColor!important;color:#ededed!important;text-shadow:none!important}
+body :is(p,li,dt,dd,figcaption,blockquote,label,small,.archive-note,.section-head span),body.obscura-portal-section :is(p,li,dt,dd,figcaption,blockquote,label,small,.archive-note,.section-head span){color:#c6c6c6!important}
+body :is(.kicker,.type,.manifest,.footerline,.nav a,.archive-index span,.doc-label,.source-extract>span,.ref){color:#b8b8b8!important}
+body :is(.section-head h2,.hero h1,.card h3,.directory-tile strong){font-family:Georgia,"Times New Roman",serif!important;letter-spacing:-.025em!important}
+body :is(.card,.directory-tile,.mode,.catalog-tools,.catalog-pills a,.catalog-primary,.rain-section-jumps a){border:1px solid #747474!important;border-radius:0!important;box-shadow:none!important;background-color:#171717!important;background-image:var(--grain)!important}
+body :is(.card,.directory-tile):hover{background-color:#242424!important;border-color:#eeeeee!important}
+body .card .copy{background-color:#151515!important;background-image:var(--grain)!important}
+body :is(.section-head,.footerline,section){border-color:#656565!important}
+body :is(.card .n,.card .cta){border-color:#858585!important;color:#ddd!important}
+body .card .n{background:#121212!important}
+body img:not(.sigil):not([src*="emblema-ritual"]):not(.obscura-logo):not(.obscura-portal-hero-logo){filter:grayscale(1) contrast(1.16)!important}
+body :is(.obscura-logo,.obscura-portal-hero-logo,.sigil,img[src*="emblema-ritual"]){filter:grayscale(1) contrast(1.1)!important}
+body .card-ophiusa .thumb{background-color:#151515!important;background-image:var(--grain)!important}
+body .card-ophiusa .thumb img{background:transparent!important;max-height:88px!important}
+body :is(.thumb,.artwork-original){border-color:#777!important}
+body :is(.card .thumb,.card .artwork-original) img{border-radius:0!important}
+body :is(.nav a,.rain-section-jumps a,.support a,.catalog-more,.cta):hover{color:#fff!important}
+body :is(a,button,input,select):focus-visible{outline:2px solid #ededed!important;outline-offset:3px}
+#obscura-portal{background-color:#111!important;background-image:var(--grain)!important;color:#ededed!important}
+#obscura-portal .obscura-portal-visual{background-color:#111!important;background-image:var(--grain)!important;border-color:#686868!important}
+#obscura-portal .obscura-portal-tile:not(.support-tile),#obscura-portal .obscura-portal-tile.support-tile{
+ background-color:#dedede!important;background-image:var(--grain),repeating-linear-gradient(0deg,#00000008 0 1px,transparent 1px 5px)!important;
+ border:1px solid #f0f0f0!important;border-radius:0!important;box-shadow:inset 0 0 0 3px #dedede,inset 0 0 0 4px #343434!important;
+}
+#obscura-portal .obscura-portal-tile:is(.support-tile,:not(.support-tile)) span{
+ color:#151515!important;-webkit-text-fill-color:#151515!important;background:none!important;
+ font-family:Georgia,"Times New Roman",serif!important;letter-spacing:.045em!important;filter:none!important;text-shadow:none!important;
+}
+#obscura-portal .obscura-portal-tile:is(.support-tile,:not(.support-tile)) small{color:#343434!important}
+#obscura-portal .obscura-portal-tile:is(.support-tile,:not(.support-tile)):is(:hover,:focus-visible){background-color:#f6f6f6!important;border-color:#fff!important;box-shadow:inset 0 0 0 3px #f6f6f6,inset 0 0 0 4px #111!important}
+#obscura-portal :is(.obscura-portal-top,.obscura-portal-bottom,.obscura-portal-bottom a,.obscura-portal-tag){color:#d5d5d5!important}
+#obscura-support-panel .obscura-support-inner{background-color:#111!important;background-image:var(--grain)!important;border-color:#bcbcbc!important;box-shadow:0 0 0 4px #111,0 0 0 5px #9a9a9a!important}
+#obscura-support-panel .obscura-support-inner h2{color:#ededed!important;-webkit-text-fill-color:#ededed!important;background:none!important;font-family:Georgia,"Times New Roman",serif!important}
+#rain-lang,body.obscura-portal-section #obscura-portal-back{background:#151515!important;color:#ededed!important;border-color:#888!important;backdrop-filter:none!important}
+body.obscura-engraving-article{font-family:Georgia,"Times New Roman",serif!important;line-height:1.75}
+body.obscura-engraving-article h1{font-weight:500;letter-spacing:.07em!important}
+body.obscura-engraving-article h2{font-style:italic;color:#d4d4d4!important}
+body.obscura-engraving-article :is(h3,h4){letter-spacing:.035em!important}
+body.obscura-engraving-article :is(.archive-index,.source-extract){background-color:#191919!important;background-image:var(--grain)!important;border-color:#777!important}
+body.obscura-engraving-article :is(.note,.archive-disclaimer,.document-photo img,.plate img,header,footer,h3){border-color:#747474!important}
+body.obscura-engraving-article :is(.document-photo,.plate) figcaption{font-family:Arial,Helvetica,sans-serif}
+body.obscura-engraving-article .document-photo img{background:#101010!important;filter:grayscale(1) contrast(1.08)!important}
+body.obscura-engraving-article :is(.plate img,.sigil){filter:grayscale(1) contrast(1.16)!important}
+@media(max-width:600px){#obscura-portal .obscura-portal-tile:is(.support-tile,:not(.support-tile)) span{letter-spacing:0!important}}
+@media(prefers-contrast:more){body :is(p,li,small,figcaption){color:#ededed!important}}
