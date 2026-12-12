@@ -1,56 +1,80 @@
 {
-  "updated_at": "2026-12-11T00:07:56+00:00",
+  "updated_at": "2026-12-12T00:28:56+00:00",
   "coruna": [
     {
-      "title": "Pedro Almodóvar visitará A Coruña para conversar sobre su cine y firmar tres libros en el Centro MOP",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSHZIV0M5ano0TjF6c1o2LWp1WXU5NUdrS0RDZXhwa0xSZkFvRWY5TVp6dUt5N283MzQwb1JFQWhlT2loQjUtYU1FYmNzaFpMa2x6TFZZUVZFOUw5c3I5c0Z4ZGZWWWNhdG9ySzQzN3VrOTFLVWRLUS1ld3R3dERDLVVWdEhHaGxNR3JldGRaRDlGVjd4SndvRkpqY1VUcUQteXhjb29lWVYyX3dwS0hMTW1PYllvczNnMFdIZG9mVm5KZENjMmVqTzlrZ1k1YmN2WGRvag?oc=5",
-      "date": "2026-12-10",
-      "source": "ACoruñaXa"
-    },
-    {
-      "title": "Loquillo cierra el cartel del ExpoRock de A Coruña, su único festival de 2027",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0R0bWRTVkJ0azFoUTdaX2YxUE9NWXZWaXFGLUFNTTRBMTJHQ013Njljc1V3eDJjREZUY1NCVWhBdHVBVHRkTjd3SHp6aFdnVGxwN1JDMXotaWFPY3RxXzJQb2x6eWV3UDFpSm9Ic1RxVWFoQUJnMERjVERkQlBhNGhhMzljVk5vcVNXTEhXRng2YU9BTDllQVMtVmlTRm95QkJPQdIBqgFBVV95cUxPdy1iOGNWdjY1aEEtSFNmN1dnOWNFUlBhZ21sN1Q5WWMyNUlaclVBUHlvbHRIU01ZUFBDRG5FQ3c0Qm94YU1zXzVRajhwZWREM2dVemxYd3JnSXpwN0tVTUNkOUM3ZUFYUl9xM0I4RUtydVhsUlg2UjB3Q0J6Nm1CdTNmZ01YN2NMd1Jud29LTlVNeW5leTB6Y011MEdKN21OVWxGOWVpR0FQdw?oc=5",
-      "date": "2026-12-10",
-      "source": "La Opinión A Coruña"
-    },
-    {
-      "title": "Loquillo completa el cartel de ExpoROCK en A Coruña, su único festival de 2027",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNEFweGVLbFVHTzFUZEZvbHRFZUhwek1TY0NGMXFVQjZnMTFJa2ZOSk9QemZ5RGlPcGZlcG52MktaRnVBQ0IxaXdqOWZnYnNMdnBDSm4wblZWeXFoV3daWHZaME9obThOM1FxaGVYeklKd2p5U1NDbjEwTWF1WVAyTE1oTHFhVll1bXlPcEdVMkEtTzRHTG5aci1MUUowR2NmODRRbHFaMVQxaldGREdnVXVibkhJdFhRRjRYdXVjTUpobC1OcXVQaFNBTEFndjTSAdQBQVVfeXFMUHlTbzFJRVdTbTNYVXhqdnlpcFdERF9Yd1MxeHJveTJlODRmdnZBZXdvWU94M2FQdlVHc1VlbjdsUEZlaHZHZzV5Tk9hdldsY2s1VG5NSmVLdHUycnFTbFExYXBudVowMm05VW1VdWFnSWdEVVppRGdMQ1JhSW9xN3dFTU44Q202VzUwaVNvaGlBWUgyRE5QUDJtVjJXU2ZoNGVUaWVRR1JQaXMtYTBTdWptNkdnSVluM2JOWlRqMTBJbmwxeElaMksyT0RrQkNnN21WUXo?oc=5",
-      "date": "2026-12-10",
+      "title": "A Coruña dedicará a Perfecto Estévez la sala de exposiciones del Fórum Metropolitano",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQU4xcFh6SkZKZ0xIbEs3aDVXVEtnQUtPOE9xRlJ3dUh1R3IybWZ4UGk2R2I5UEt5V2t3bWpkUHhNUEpTeXQxWW1ZYlh3TXNhcEVCamtqbmN5YTRCSEJQVTVpOFAwUHhoa0pBYzQxcjFRYkhRN2dZRWU0SWdrVDByV1cySlViN1RRT01uMDM3VkpMNmRENUR6MG1HeWZrUHlBSTdudW5YalpmSmxkaFF6X1RYaVB1di1TVW5GNnlOMVFTdnlKVVBjZG11NmRiRDI4eFBvZno0MURqNlpx0gHiAUFVX3lxTE5yZS1UNXFENEc2aVNrbzlUWjZCUkFyUEJidVBhMGFtNHNJVlI3T0d4TV9EMW8yd3FkWjN6MzJaNjNnS3g2Q0NPb1hmVGc5Z3R6WGZycEJIcEpTQU5iZHhpWnlLQ0dhamh3YWhpTzF6T1lFbmd0Ty1qc0hnODNQbHJoTHBEMV9DSFNZYXNrVmtRS3VGQVdrdGtUc3hKRk5Xd2JHY1lsS0VTM2RCVS1lSkc5T2lOeXFCb0VmTG5BYnZoZmlKOTN6YlBuUFkySjNFRGxLOTd0akVGRDNUektuUFdQMWc?oc=5",
+      "date": "2026-12-11",
       "source": "El Español"
     },
     {
-      "title": "Artes plásticas, cine literario y novela histórica protagonizan la agenda cultural de este miércoles en A Coruña",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNeUlVLVFoWThncGozd3JoYm82OVVacXlNY0VoWTZSaHFnT1FHeUpUN3VYbUVKSlZjOE5tQXFVeXdtbU1VLTBqR280anNveVRpYmNPWkJJUFJNbHNORXcwNG1OMmIxaURoMTR2amNTT3dFN1BrSW8tdnVnUnY3RkQ5dU1pYXNWX2tsVkVwSEJtdldNR0pjYmhZZDViR2hTTk4wbk9rQXlBVTBYcXJvUnJkUWVldk40VUtaakFOeWtPN2FvdEVCdnZ3SFRmVDZBM3VEQ1ZkbzNVQk9tQ24xbVJsaHJfeVFmSTB2ZXhqejdnLXJLeWxnSU41d2Nmd3hsUVYwMUZxcUxzdmY3M20yN1BrcTh2enRKSUt3bkhRRjlVTU5vMlHSAaMCQVVfeXFMTXlJVS1RaFk4Z3BqM3dyaGJvNjlVWnF5TWNFaFk2UmhxZ09RR3lKVDd1WG1FSkpWYzhObUFxVXl3bW1NVS0wakdvNGpzb3lUaWJjT1pCSVBSTWxzTkV3MDRtTjJiMWlEaDE0dmpjU093RTdQa0lvLXZ1Z1J2N0ZEOXVNaWFzVl9rbFZFcEhCbXZXTUdKY2JoWWQ1YkdoU05OMG5Pa0F5QVUwWHFyb1JyZFFlZXZONFVLWmpBTnlrTzdhb3RFQnZ2d0hUZlQ2QTN1RENWZG8zVUJPbUNuMW1SbGhyX3lRZkkwdmV4ano3Zy1yS3lsZ0lONXdjZnd4bFFWMDFGcXFMc3ZmNzNtMjdQa3E4dnp0SklLd25IUUY5VU1ObzJR?oc=5",
-      "date": "2026-12-09",
+      "title": "Crónica y fotografías de Bunbury en el Coliseum de A Coruña 2026",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHd0YVJnQ0VOMk1VMTluOWxLNGxGdEFXcDM0dmJMaktKSlhDbG1SUGZvWEY2MDdqbEo0Mk5Pak1sTUt1RFRCU1M1aWQwODFLVERmZURRNFdFenAtVnVYMWFnTEl2bjIzR1pKRHBlWFRuczBVNGhyMXFaTUtrN0NpQ0cyOTFPQm5rVTU0TE1TQmFsb2JBT3VWU3lSNl9EdDVEckFFUUhvcjQ?oc=5",
+      "date": "2026-12-11",
+      "source": "Galicia en Concierto"
+    },
+    {
+      "title": "El Morriña Festival 2027 de A Coruña anuncia a Rels B, Eladio Carrión y Melendi como cabezas de cartel",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbXQ1cUdhM3A3cmRQdHQ0anZHaVRTZVNJU2FUajVXalVkOFFodW13UWU0dk1RRmk3TVB2OG1jRWZRWC1CU2VDb0FqVlJFMXZqSnZxVzdSTUJkaVl3SVdsYXFSdjhSc1N1UDdOZ3JicHdUTjBrNXFvVXNLMkxFOWRDT1JOeVlnWmR2dUxXc1FpX2tzR0JEa0xmaVB0czNlOEN5cGZwMl9HcVJ5aDF6VS12MjMxbHlrMTJuYnFfSmlvYjJESjg4dzV2bHdOVU4ybEVPaXFRSnduQ2Q?oc=5",
+      "date": "2026-12-11",
+      "source": "La Ganzua"
+    },
+    {
+      "title": "Morriña Festival 2027: Melendi, Rels B y Eladio Carrión encabezan el cartel en A Coruña",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSTd6Q0hoRW1Hb3NlZGw4T1ZTNTBPNGRTai15TWd3NFVvcVZvU1Azbnd3aXhrYzhGMFJZSkZYZ3RWWkxCZDhSZF8xSTg1azQxT0dFWFhraERjcEdmeXZ4ZTl1UmpzbGV5a2NiaWh2OHZJcW9Ma01SQ1ZCSGFGdWtQcGpsVWs0ckpKaUxqQUM2WnlESFB0enltYkl6V0FiV2dvMlJQRGlONXJQRnJVNldFd216VDh2Y1F3b2tqS1NDNGQxRjNzZC05a3J1c2tSOXJwVldjNkpfU3htMjlQYllrRDZEQzR2a3l0RzlV0gHrAUFVX3lxTE5JN3pDSGhFbUdvc2VkbDhPVlM1ME80ZFNqLXlNZ3c0VW9xVm9TUDNud3dpeGtjOEYwUllKRlhndFZaTEJkOFJkXzFJODVrNDFPR0VYWGtoRGNwR2Z5dnhlOXVSanNsZXlrY2JpaHY4dklxb0xrTVJDVkJIYUZ1a1BwamxVazRySkppTGpBQzZaeURIUHR6eW1iSXpXQWJXZ28yUlBEaU41clBGclU2V0V3bXpUOHZjUXdva2pLU0M0ZDFGM3NkLTlrcnVza1I5cnBWV2M2Sl9TeG0yOVBiWWtENkRDNHZreXRHOVU?oc=5",
+      "date": "2026-12-11",
+      "source": "Cadena SER"
+    },
+    {
+      "title": "30 artistas en la feria de arte contemporáneo Varco",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYW9MSWNwM1FXR1hVWkFMeVA0ekdUYUVyTzFoNVphbGdjU1NlQlUyZnFoUnZUYWplYmx3YWh6bnpuOWRLRlREZUJ2b0FIR0FtcW9teHdYbE5OcS0xUHFjajJPYk81LVNrVkNmV25qUlFYZG13NmQ2VVFMQW1ycTJMakFLWjU0elpza2tUb256NHNLZkNwUjdHZkZuc1RrX1FzcjFDUVZsY3AtZXZDeEtHZDRibDlFLW9XZjVib192aWN4enRGRmR3YTJHMkI2YlNPQkdvVkFvd0dGUdIB2gFBVV95cUxPYW9MSWNwM1FXR1hVWkFMeVA0ekdUYUVyTzFoNVphbGdjU1NlQlUyZnFoUnZUYWplYmx3YWh6bnpuOWRLRlREZUJ2b0FIR0FtcW9teHdYbE5OcS0xUHFjajJPYk81LVNrVkNmV25qUlFYZG13NmQ2VVFMQW1ycTJMakFLWjU0elpza2tUb256NHNLZkNwUjdHZkZuc1RrX1FzcjFDUVZsY3AtZXZDeEtHZDRibDlFLW9XZjVib192aWN4enRGRmR3YTJHMkI2YlNPQkdvVkFvd0dGUQ?oc=5",
+      "date": "2026-12-11",
       "source": "La Voz de Galicia"
     },
     {
-      "title": "Museo Arqueológico refuerza proyección con préstamos nacionales",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xeHdpc0M5OXVZN21MV0xiejdQMHpBZVg5aUlKMDB3Q3NnR01rNkptNDh3elR5UW55RDVQNWw5WE1HRUdsdUh0cjdZUmxuNzRNVzNJLU84ZlJURUdMRzUtbGRFYWlISUE1Z1pWcjlhZ2ItUzFtcUtFdTd1Yw?oc=5",
-      "date": "2026-12-09",
-      "source": "vivirEdiciones"
+      "title": "Víctor Manuel y Carolina Durante lideran un sábado de música en directo en A Coruña",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRE9mVmlCTWFCcDJLN1Q0S0JYRkdZVkZTTjNaQVJSNlZ3Si03N1NzRUFDUHRIZWg1eWEwaWl2OXBzMmF4LUxudVFIZTBXdFhqb3FNUVktUmR1ejlJcDdNMW9peHZTZWVxNFoxWURwbmcyVDAxY0pOSXJzTVE0NFhQS21XWEpUMVlYSWFqTDhjaVRjMHZQYVd5bXoybk5ZYTVHTWc0cVlGSDkwdUp0R2JvNU4wYUlGOWM4ckZrTTlYd1k0MllhbTdDSnlENW5lalRzUlFWRUpnaTVKUEsxeURQTm1LVlNrU09PTjdva0FPSjNxUmJtYTZLR29LdlBodmVoYVHSAYICQVVfeXFMUERPZlZpQk1hQnAySzdUNEtCWEZHWVZGU04zWkFSUjZWd0otNzdTc0VBQ1B0SGVoNXlhMGlpdjlwczJheC1MbnVRSGUwV3RYam9xTVFZLVJkdXo5SXA3TTFvaXh2U2VlcTRaMVlEcG5nMlQwMWNKTklyc01RNDRYUEttV1hKVDFZWElhakw4Y2lUYzB2UGFXeW16Mm5OWWE1R01nNHFZRkg5MHVKdEdibzVOMGFJRjljOHJGa005WHdZNDJZYW03Q0p5RDVuZWpUc1JRVkVKZ2k1SlBLMXlEUE5tS1ZTa1NPT043b2tBT0ozcVJibWE2S0dvS3ZQaHZlaGFR?oc=5",
+      "date": "2026-12-11",
+      "source": "La Voz de Galicia"
     },
     {
-      "title": "El Museo Arqueológico de A Coruña abre este miércoles el plazo de inscripción para sus talleres infantiles de Navidad",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOGQ0WG5iOHU4N1V0cTRCN0tNdWoyUHNmaWxCeVhkTWxWZXhHaVk5UlcwZElBUHRic2VteEU0dGpxUFk2eFBEUjVVdjhXYm1nbUJkcUZnQkdPMGRWQ3RtVHpjcVNfMmlHQVhfR3hjaUhmckdWRmZ6RVVCZVZhQ0tiUmFQd3dtN1A2NzNNOFVYSkFJUWRYUmZ5dVhuUmU5V3p1aDZYNE9LbUR4NTY0LV9OMFZDcC0xY1pQOU4xZ0hEaFhlSTd1MnhFVDBzTzgtQkpKSEhndEZNYU5WTWFFcC1sRDNNMUJ5REpnTXZRQTQtb3MzNW5VWGluSE9wblJmVnRkbHpvRW8xYnI5MmI4?oc=5",
-      "date": "2026-12-08",
-      "source": "El Ideal Gallego"
+      "title": "Primer avance del Morriña Festival: Rels B, Melendi, Eladio Carrión, Barry B...",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOTQ1RC0wZDF2SkFBbTNmZzRCVmpKbWRoLUExclJaa3k1TFN4Ukx3OUJjaWp0Z0toS2c3MTV2bDNrX3oxRTVwYzlfak15WjBtSlNHSV9mOGM2VmZ2UUlhQmFrc2dTSGYtT2RNU01wTS1hZUpkTmRoWFNBN0Z3X0wzOGRwUGtmTXVpM1hpQ3k1ZUVTSzBTdjNnWTc4NmdkTkNRTW1Nd2ZLM1NtSkZKeVZGalBGN1BuY0JvTkdOVXNNZVgyZjFzTnFVQzhLOUs?oc=5",
+      "date": "2026-12-11",
+      "source": "GaliciaPress"
     },
     {
-      "title": "Abre el plazo para inscribirse en los talleres infantiles de Navidad del Museo Arqueológico de A Coruña",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejVzR0VaMy1DMjJuM1ZaVE9Za2wzU0stWVJmVEpJbGNISm1NajcxVlZpdWpndFg3SUdMZWUwUTVFUjkxVkFQbGVaU3pfenppZTZuZjU4Q1FmWXZqQmJObkxBSDJjTm11VWNyTDYySnItLWxxaFBxQ1ZlQl95ekJUMUxLZWNxRlgwaXB6bDlwdWNOb19QMlJCaFhPM005bkx3TndJVEtMeUlUZ9IBrwFBVV95cUxPUGlnM01zUnNJdWRaV1VkZ0hJME5YNUlLblRlZllwZjZhRElNRmo4R2JwZThQNks1TmVxZHF6RkJZblVmdng4M0haMXA2dV9EZV9KVVp3UEhkWUtjRFBacUhScTRxOTZpYUpYYW9WWjR4aHVtanhTWU8weXUzRWhXY0x6ZVhmNzJjWGFPQTFwQ0ZXWlN4ZUt1dFVyX3JsZkRLMDRpODJFU2pPSnhvbG9F?oc=5",
-      "date": "2026-12-08",
-      "source": "La Opinión A Coruña"
-    },
-    {
-      "title": "Las mejores exposiciones de arte en España en diciembre 2026: Antoni Tàpies, Durero y Sorolla",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUlp6MG5XbzE3cGNwRlV0akJpWXZkb2N6ZW0wUkJDdVk5ZVgtTWxvZjRxdXNkQ1otZGt1c2ljMVN3Zk1sYk5ES1NKazBPWFhEODF5UnpQUzJCLVNBc2RuS2RDSTBOOHUzTWpFSEJvbXZxSnFWUlg3enlERk42Y1AxeTdDcExYVm9talZ3ekJENTFxWHlnOFBuVDJRLXd1OFlMUlVNZWVVaS12cVU5TUNRLXYxNURlZXF1UzFxdUdkckhlZjRvNkR5aGxR0gHKAUFVX3lxTE9wOHRCcnFnMDlXNFRGNjhWVDB1R1plbnk3VTRycjVlY0ZmMm9SNVhMamswM3dRWXpEZWhkRUVvWGhPbFJQV0lhWENacUNFOHB6VWtVUDNyNjVYcDlkbG5EeHVEZjQxYjRJaElITldaWWQyZGJBOEdZalFJaS1FRlhGYl9RNzYwaDdra1JSWHJvNW1LT2ZSZE5mNnpwSHBYZTZrcGRWdEk2blZKYUc1bjFGOVhaajlYdDUwc1Bzblh6eFBMaWlCZkU3akE?oc=5",
-      "date": "2026-12-08",
-      "source": "MARCA"
+      "title": "La Torre y las galerías guían los edificios singulares de la futura fachada marítima de A Coruña",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNckFmT1JPeG9vQkxwOHZ3aklER0IwZ3dKZTdCWEtVRHN6b3RZbU4teG1Pb0EwVVBhaHNqdjItR2o3S3FPLXlBZGRkU3hWX0pJdVQ5Y2d0c0xWNnFUZmtYMmtaUV9CdmRTMFYzWVZFSUVQRXNpN2JSc3B3V2lhQlRndXFvWndjektXVWdHdllMLXlBYXdmZHNYbkpJbnQ3N3dibVZUUThPc0h2cmtrdHMyYmdjek5ITmRRTGVoNTVWdHdiLUJaU2UwUk4wZ1I?oc=5",
+      "date": "2026-12-11",
+      "source": "Ven a Galicia"
     }
   ],
   "santiago": [
+    {
+      "title": "¡Ya hay fechas para O Son do Camiño 2027! El festival promete grandes sorpresas en el Xacobeo",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWWx4UlJNdkpBZDhUN0JGRHdibHJlQWN0M0dNS0NJbjAwWU5HM2xCS2NFMThsblNwZDBkWngwUWpSSEJXWXpxMDlrWUQ3b3pnX0FxcVc0OVRIVkkycG5ab0JOZU51elBSbklrNngxbFR4cFhzbzA5RExCOUlnWjFyZ0JrLTVfU2xEMG92X1FXb1Z4WGhMaDF6Mmh4T2VZZk9iQnV2N3Z1SkdjR0JVc1lzTGx3SE50TnJDRkxHUmJrMkhNWHh0WnRhY0dCTmo?oc=5",
+      "date": "2026-12-11",
+      "source": "GaliciaPress"
+    },
+    {
+      "title": "El festival O Son do Camiño desvela los primeros detalles de su nueva edición en Galicia, ya tiene fechas",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVGJFUHRJVDJTdHNKOC1KWkE4RkNnNS15NjRib0ZUR2dJRHlyLTExVENlaFRtakRKWlZIN3k3VVZJRnB3MFE0aHZpRVFMcFVPclFmOXNTZXpJeUkwRlFtblhBelFOM0RDSG1ndm9EM0hSRUppSk1SZFFON1hFRXA2cFdSR0pYdGk5WkhMTDV3VksxNklQWVRDQzVDUmpzWHRnT0FvMjUyWjBqM2w1aG42c1A1MDF1cFRQbjAzdUVPdjVQTXBrWngxY0MycDVCQ194Q01fdFdSVdIB3AFBVV95cUxPcG1PZXQxdmplNllEb1plc2M3SW11ODdXaHVJTzJVZDdTWm5lMExjRDhBU3VJekQyMF9SMEVpZlVDbWYxcjVKb1M3Ri10VFBzdnhWYnNnbTNqdzU4T0NNR1o5VWRNd0V5Vzg5OTBxM3pJR3Ixc2JXT2l0YWtsWEwzQzRlbnNUeUJyZ0phTUVabmx3R1puZHJ0WENJRW84V1B2Z3dyRll4S1VyM3RUbzhJOTRJb0M4UTRETEFBSVppcm8wWklNaTVFbU0tMlF5bkFlclZOYjNscDBnRVh4?oc=5",
+      "date": "2026-12-11",
+      "source": "Metropolitano.gal"
+    },
+    {
+      "title": "\"Jupiter\": los límites del poder ante una catástrofe mundial",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NQ1FqWGVUVUIwRzBiTWdaNzJpUHFHZXozSjdzcjBWN2NuWWJCRllET2VGTGo2Y1hyNHJwclNNMG5yMzV1Z3pzVGJibHFGVko3NXRWTGtLNUNqYnQ4cy1HQWZNQQ?oc=5",
+      "date": "2026-12-11",
+      "source": "Cinemagavia"
+    },
+    {
+      "title": "La exposición 'Stolen memory' recupera objetos confiscados a víctimas del nazismo en Ourense",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWVF1RHBxUjJNYW1meTl3S3NtcEQ4TldVdmFkbVUwMnoxTnh3ZEtaeDlYZUc0Z1Z5bTBmNEZuNld3V045dHNBdDdTZlppNkN2X0YySWlWUENhc3ZxOTcwRmZndGstXy1zS1NJWW85TUJLak14TmxhTTNBMlBRejh4S25mQWZpTmdJS3dZSTZRbWpkN1FieC10Z1FBQVdQVE9ENWZvRVdBWVBOSmFMYnRiSmV5YzFfV044OEt1Y0NqZlVzM1Rwa0tmOGt4QQ?oc=5",
+      "date": "2026-12-11",
+      "source": "diariogallego.es"
+    },
     {
       "title": "Bronce y oro astur en dos de las exposiciones más potentes del año",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc3BTeUJISXl4REItU2VrUXFUNnVrRk8wWTlVLU5aTUFoR1BKWE83bi1NVjVzeUlOamdzYWowdEVwTjJScEhyU2ljRzlYUVBvVWUxNGJicFJtUlB6SlJDdTctbFQ3YVQtRDEySTdZU2Jwb0UxbWl3UFRMUTFlZWdpTU55NUpodmJqZFlLUmcwQQ?oc=5",
@@ -70,37 +94,31 @@
       "source": "Región Digital"
     },
     {
-      "title": "El Museo Arqueológico de Asturias cede una veintena de piezas",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2VoRTYyVUJ4T0k4Y2wtSzh3LW1KajRtdlV6R0JqUUoyTENKazRVVkMxSHBNZkdfQmN3SWppX2xzV1hTbVl2UmRUaXdRd3ozZ1pQMVYxbHVhSmw1ZWdsYkphQlRFSkNTUkwwbUtaMUVDWXBhNUNReWtBSkV3MUV4U0p3dWhNYlRhSUxhUElqa05MeTA4aklUMllSaFU5QkJka1l4RFhYV2RiZEFieVJtUE9ORkkzZmhZ?oc=5",
-      "date": "2026-12-09",
-      "source": "La Noción"
-    },
-    {
       "title": "La Escola Municipal de Música de Santiago celebra su tradicional Festival de Nadal este viernes en el Auditorio de Galicia",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDc1ZUFobFpmNVQyQlh2a29TRjh4bE9yNEpxR2lfc1dIajlTUnhYaVVaM05WaTNuQkR0Q2lfR2ZPMHNaZzJTdkpkbFMzcWd0TWswN2xpUHZTWTJiOTFhNDJBb1luSUxwcWNlZU0xT2JNTXM3NENyS3pJbGpfNFZJelZrZXFfU3dBZ2xnWnR1Q1gxb01FNmhFNEN5Sk9NaWdnUGhOdjh5bFAyQl90bDlNZWRNWi1OaU5KN05JR0VuNHVjT2kyTEJRUHpZRTlkTmIzQU1oMk9UMlpidGVkUExaQklyVkpKWXI5RUJsbjBlYTFwU0hudDk4?oc=5",
       "date": "2026-12-09",
       "source": "Diario de Santiago"
-    },
-    {
-      "title": "Museo Arqueológico refuerza proyección con préstamos nacionales",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xeHdpc0M5OXVZN21MV0xiejdQMHpBZVg5aUlKMDB3Q3NnR01rNkptNDh3elR5UW55RDVQNWw5WE1HRUdsdUh0cjdZUmxuNzRNVzNJLU84ZlJURUdMRzUtbGRFYWlISUE1Z1pWcjlhZ2ItUzFtcUtFdTd1Yw?oc=5",
-      "date": "2026-12-09",
-      "source": "vivirEdiciones"
-    },
-    {
-      "title": "Monseñor Francisco José Prieto inaugura con su bendición la exposición de belenes del mundo en Santiago de Compostela",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUk9OLVJ1ZkctLU02MXloMW91SWx4NWtFTjVBYW15aXlTWjJnYUFxWFFpMVRZQmZ4YXVLNTVsYXpabGpVWmMwV1ByUE5sMWNkWF9leHlCRVY1VVpDRDllNGozRGtGSURiSVRkSUFkSzFPNHpuVTFjdGxha1M3NzEtdTdVaThnZFFZRlpVUUxJanp2RlZQQWV3eE1GNW8tbVRFa2h2UmtTOFJ2S2R0WlFuUQ?oc=5",
-      "date": "2026-12-08",
-      "source": "El Correo Gallego"
-    },
-    {
-      "title": "Los fieles de Conxo improvisan un villancico junto a monseñor Francisco Prieto al inaugurar la exposición de belenes del mundo en Santiago",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzh5cGJzLXVIUV9zSmRBSXpYWEZYcFo4cGs0bTdONUlMcTk4RWFYVmxpRWJ0RDFvSE1RTFFrS3lfaHNXSk5ka2lxMUM2UXFLcS00YmVUMVNUVjdzZ2c3ZndLU203cWtJWTVfNmppd2Qwazhic3BadWtNU21hV2s5bGRoaEZHakIyaXo5eEdNaW1ZRFVXT01WckQ2ZktzUC1MTWg0eFlYeGtrcWJ4SzJBVjZYZko1NEnSAbwBQVVfeXFMTjRKUXJ6TE9jMWF4dFNNNGN6Tk5Gd2NmZUIzbHlfek1fQU9kVm5LLTNZUExlUW1JRldSdEZCQ1lJWUFHQ1Z0RUFSWTZBbzlmV3dlbXZhUjdQdGpJZk8xem9hMG44VEZjdlBKSUJOZXF6ZlhvSGpwWUw3cHQ4akhPc1J2b3RwTEdaajdZaGFBdDd6WWhjc3BXbmxCbG50bm9icW1kcElPeGI0LXBlYTFrUElmbzVaMnk3Q2FjM18?oc=5",
-      "date": "2026-12-08",
-      "source": "El Correo Gallego"
     }
   ],
   "becas": [
+    {
+      "title": "«El proyecto busca acercar la realidad del África austral y superar la visión del arte africano como algo solo utilitario»",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTFRYTVpNaFd5Zm04RzJxSTMxQ1JDTGZZMVRybTN1X2dqWEVTVTl5eGpldzlmS3liOFRiaE04N0ItMzNra1RCWWhFMTNRcFNFVE5weTRHNEItQ0otRjYzUlMydWQteEROT042ZzcyZlMyOE1mYXh0S2Z4MU01WVMtcDFNZTd5ZEE0Y1B1Q2paNngxRk9pbDFGbXZqNGNTWnFoOVFfZXlDc2prOTB5YkwyUnFlbno2cVNmMkxoWWxEWS1pazlRSzRBbnB6cjQwTjZuX05RUTNDakJNa1pQOHJPQ2JrbWJQYktrWGlyYTFBdTdPZUE5?oc=5",
+      "date": "2026-12-11",
+      "source": "Getafe Central -"
+    },
+    {
+      "title": "Granada entrega los galardones del Premio de Arte Contemporáneo y abre exposición en el Palacio del Almirante",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcDBya1h0SFU2cWwzb1UwMjF0QTlWYXJ2V3NmZ3JVR0ZDQUdiLWpoOXpCZFdrWWFwTWpSUkQ3US1OR05BMlE4Nm1EVmgtMGVhUmpFUVBkSFFCWXhQSXBjUUl0alFVNzFXbEhReU9SZTdvVVVfOWN6SnVFWnhweHBZT0NoaXNUakVBUDEySnVra21KcE5oUWM3clJaUkpOdTl1SXZuLWZ1LS1wRmRWVGxEb0dob0dXR0JyWEpZTTB5VnRab3ZKTnJmZ1NoVy1YelNQVkZRVm1yOFZ1ZDVnMk5ZUHMydkNGZw?oc=5",
+      "date": "2026-12-11",
+      "source": "Europa Press"
+    },
+    {
+      "title": "El Premio de Arte Contemporáneo de Granada reúne a 70 artistas y reconoce a cuatro creadores",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeTBPbG9oUlVZSVBvV0ZuTGNpNXlDcUQyUjhLbHBtbEsyNGVhZDd1WFJzRHFVcUkzTUNTdjNET3lYMWo4VndjUzdWZ2c5d2tobGhDU3JfRlgwTEhRVE9ZcHF6aUFHbWNLRXh4VlRRbHhRemUyZ3I1ajU0WnRST1gwblFaQ2hqTS0yWldXZGpKTmN1bzhMc01BT0dqWGtwU3JRWjh2bDJTUVZ3cXhqQ042UTA2dUdOYlREcGN2UnNuWWVhb3RHdnBqbVRjM2JfSnVE?oc=5",
+      "date": "2026-12-11",
+      "source": "Granada es Noticia"
+    },
     {
       "title": "Vila-real refuerza su proyección como espacio de creación y experimentación cultural con dos residencias artísticas",
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd3VFSzJwNUN0NkZobmlsSlFHUHVMT2FObURfbEl0NFNnczNkNzM2Tlh2Qjc1SWtFV0t2RktXY3ZJN0pWb1JtaU5PVGVYMERHNGJYNG1vUE5Hb1RVSEJfWFpfNzdMWkNvcWpZX1ZLYk5XSkhmUmNkNzgzVFZFTzBOX0xqY0UwR015SVRtVkJXQTc4U1hManliOHV5U3gxNE93NmExWkhZOUpTbUJ6M1JTR3ZlZXk2Ym1BcG5lWlUtajB2aDItYmdEWkljM0xXMndMNjlrRFFKVjIxSWpfenBYSDV5dldvWW9hbDV1SFMwcGlyQTZQWDBSdldQMA?oc=5",
@@ -114,40 +132,22 @@
       "source": "Castelló Extra"
     },
     {
+      "title": "El Ministerio de Cultura anuncia ayudas para autónomos y empresas del sector artístico con un presupuesto de 300.000 euros",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeUpIM08tSVo5WHhrMTVkN0RQZEl1Qmk5eW41QXJmYUJPQzZDSjVVWnpjZmdmWG1MSmJkaHVSV20zUUZoa0dnbnk3REl0N3c5bkgzWHNsak82c1h0ZnROV3BMdmx5Q0gzOVBBZ0MtZVcyZ1hDU2QzbHNlVHZ3dXU1X2RuQi1HZmFKRE5BcDdrZWo1NXBsZGRQeV9kZGpYTi1FenlSVlE1ZEhxbXB4cHg3X1ZPb2N4Z29tQndCeW5oMk95YzNHejhaNDA3X2NhVmE4OW5BemItR01jdHdITXZ6Nw?oc=5",
+      "date": "2026-12-10",
+      "source": "Infoemplea2"
+    },
+    {
       "title": "La red TEJA abre la tercera convocatoria de residencias artísticas de emergencia para artistas palestinos",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVHpxWXlsdFBzd0RFS096M3BSTjcxMUNzRkdfM1B4RjU5cjExTEJmUFdtWGFzUWJBdnVrMHRzMnJWdjRkelFGci1uZy12b2JKSUFpOU95R2NpVmVraU5BVXhDUjdlbjJIdnVGRVZGb0FBTldFM21oc2xwRnUzRjJBbmo2OHZlWWNqQTllM3VwZGFtWnNpb1RsSEFmMkh3MDdScHI4OXoxeVpfOXZxUkpMUkN3MEFjMm50RG1xVzRVNjgwS3BSWHFpZWVZaG84SWtmRks5VjBLdGpieGZPblhoQk9MUFk?oc=5",
       "date": "2026-12-09",
       "source": "La Voz de Madrid"
     },
     {
-      "title": "Talk to us – Convocatoria internacional de artes visuales (Hamburgo, Alemania)",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MVVJoQU9JbEJEbEdXQ3NjNTI5LXZlWkdkZkZzcXN5Y3Y1NndiZE44V0RUYzEzMHFpZTF2QVQ0a0hBc3BQZ2RWUW1oV0tNNkNabVlQcDdaeHV6YTFMYlhfWGRKYWkzeGUtbFZfc3UyeDJZQ2p0Nk5TbS1PZkNIdGc?oc=5",
-      "date": "2026-12-09",
-      "source": "Recursos Culturales"
-    },
-    {
       "title": "El PSOE Palma exige el cese de Gómez de la Cuesta por el premio Ciutat de Palma de Artes Visuales",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSC1RZER4RFIwTjdwQk00X09OdDZKT0czRkVMWGxleHc0VzViTHpGSXROVGZyQjdEQ0hteWlGd3I0T2hVZW5sZEVGcVFHU3ZsdWtFeEpqQ1F2dmMwSGdwVjBFRzJiMTJTTG52Rk5uSWVDSGRwVExzOHUyZ3FjRkZfRm40OHFhZlV5b252UWVJdHpvOGFmSzFwanUzUzNFeFpEY1QtclJNS014azZGN2phME0tMG5zSVpvcnItcWdYdDhrWktRWEJ4WkhmTFZMUXZaR3cyRDhFeW16Vl8zbUFtd2RweHBMZHhG?oc=5",
       "date": "2026-12-09",
       "source": "Forbes España"
-    },
-    {
-      "title": "El Centro Cultural de España despide 2026 con teatro, música, exposiciones y nuevas convocatorias",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQktucGMzeTJaV1hkT0ZnUnNWbjFPUFRvUXROUDlIN0g4OENIVTlocmxTNnY3Y3ZOYlJUTUpCR0pzaVVDSUVPNzB2Ni1SZGU0MkxQanJJS0pINS0tQlY2X3pBVUlkQmdxdjhZNjNZdEtDdjRfaEktRTFQcWhoaDhqakFaR3Z0ZkJBalRVak1WVFFiRU1MeF91VzVpemtRU1I2YVBHZHRPLUtuWjBzTEJXZFlZQ0tfRXNHbGd4aUJJUUhGTUxFTXc?oc=5",
-      "date": "2026-12-09",
-      "source": "contrapunto.com.sv"
-    },
-    {
-      "title": "El Chalet Cantoni abrió dos convocatorias para su programación 2027",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWG1VM2VvSzlCQlplblREZU5oRDFXNVdHNTYwekd2Y2N0R1licGdweEVHUzluTkRqZVhqZ0hOeHV1ZUdtbEZfTXdUVnE0b3dGTUxpbWV1eGZ2QmFhVEt5WnM5bHVRQkN3RmNlNnBzYnRUek42VDFDREpGY2ZOelZsbWNya1BVaWV1aEtHbEVkcWRETk9YcEhaeGkzWE0xZ0p5MzZzQXc1SXBMdw?oc=5",
-      "date": "2026-12-09",
-      "source": "TeleSol Diario"
-    },
-    {
-      "title": "Polémica en los premios de Artes Visuales. Ni un Ciutat de Palma sin su pifia",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0hxRmxqVS1HYzV5RXE0MlQxcDNnb2x5d1JXLVBfQ3lPeEFHNjE3UGlQMWtZT1VhcHZ0VWc4XzVnamJzN0VwQWdjRkVFaE9Bci1XMG9JTzlrakg3Qmlma05uT2piMUFaUzZ2QlBJX1o1T3BBWnR5dG9fcFlDWlJXYVZ6bDJCMjUzellWeTh3NHBkQm1DVWdhQ2tYekgyWnM4UFYzbDlVVdIBrAFBVV95cUxQWEphLS1zM3VaZmhDd21QVkI0c29NeGdEeGM5UG5kMDVDQ0FxUVNQUkU3WDdDWklxSmxrMFI4R2d3WGM3QWFkOXdMQzNqclBRNElJdHlDV1dsb3EzTFFCRGtyZXZzOVpPMmd0V19keEV4ODREMGhVbE94QnE0c2Jwb3ZsUjJucXBRT09XTndaMzNLSnN0MlM5UFpxQUJtZ0xZTkdzY05sMkd6Y2RD?oc=5",
-      "date": "2026-12-08",
-      "source": "Diario de Mallorca"
     }
   ]
 }
