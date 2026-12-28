@@ -30,10 +30,10 @@ footer{margin-top:68px;padding-top:18px;border-top:1px solid #ffffff24;color:#69
 <div class="eyebrow">FONDO DE ESCRITORIO · 2026</div>
 <h1>WALLPAPER<br>95_</h1>
 <p>T-Rex tropical. Una postal imposible para un ordenador rescatado. Vaporwave, palmeras y Rain Interactive.</p>
-<a class="image" href="https://cdn.shopify.com/s/files/1/0957/7352/4307/files/rain-interactive-trex-vaporwave-wallpaper.png?v=1792972245" target="_blank" rel="noopener" title="Abrir la imagen a tamaño completo">
-<img src="https://cdn.shopify.com/s/files/1/0957/7352/4307/files/rain-interactive-trex-vaporwave-wallpaper.png?v=1792972245" width="1672" height="941" alt="Fondo de pantalla Rain Interactive vaporwave: T-Rex, palmeras y lago tropical en rosa y turquesa"></a>
-<div class="bar"><span class="meta">PNG ORIGINAL · 1672 × 941 PX · 16:9</span>
-<div class="actions"><a href="https://cdn.shopify.com/s/files/1/0957/7352/4307/files/rain-interactive-trex-vaporwave-wallpaper.png?v=1792972245" target="_blank" rel="noopener">Ver imagen</a><button id="save" type="button">Descargar PNG ↓</button></div></div>
+<a class="image" href="/assets/obscura-migracion/trex-wallpaper.jpg" target="_blank" rel="noopener" title="Abrir la imagen a tamaño completo">
+<img src="/assets/obscura-migracion/trex-wallpaper.jpg" width="1672" height="941" alt="Fondo de pantalla Rain Interactive vaporwave: T-Rex, palmeras y lago tropical en rosa y turquesa"></a>
+<div class="bar"><span class="meta">JPEG · 1672 × 941 PX · 16:9</span>
+<div class="actions"><a href="/assets/obscura-migracion/trex-wallpaper.jpg" target="_blank" rel="noopener">Ver imagen</a><button id="save" type="button">Descargar JPEG ↓</button></div></div>
 <p class="tip">Si la imagen se abre en otra pestaña, pulsa con el botón derecho y elige «Guardar imagen como…». Desde el móvil, mantén pulsada la imagen.</p>
 
 <section id="neon-fox" aria-label="Wallpaper Rain Interactive — Neon Fox" style="margin-top:64px;padding-top:38px;border-top:1px solid #ffffff30">
@@ -47,14 +47,14 @@ footer{margin-top:68px;padding-top:18px;border-top:1px solid #ffffff24;color:#69
 </main>
 <script>
 document.getElementById('save').addEventListener('click',async function(){
-  const source="https://cdn.shopify.com/s/files/1/0957/7352/4307/files/rain-interactive-trex-vaporwave-wallpaper.png?v=1792972245";
+  const source="/assets/obscura-migracion/trex-wallpaper.jpg";
   try {
     const response=await fetch(source,{mode:'cors'});
     if(!response.ok) throw Error('download unavailable');
     const blob=await response.blob();
     const link=document.createElement('a');
     const url=URL.createObjectURL(blob);
-    link.href=url;link.download='Rain_Interactive_Trex_Vaporwave.png';
+    link.href=url;link.download='Rain_Interactive_Trex_Vaporwave.jpg';
     document.body.appendChild(link);link.click();link.remove();
     setTimeout(()=>URL.revokeObjectURL(url),4000);
   } catch(e) {window.open(source,'_blank','noopener');}
