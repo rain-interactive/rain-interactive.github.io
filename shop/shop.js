@@ -22,12 +22,33 @@ const thumbs=$('#thumbs');thumbs.replaceChildren();function show(i){const m=p.im
 const add=$('#add');add.hidden=p.status==='archivo';add.disabled=(cart[p.id]||0)>=p.max;add.textContent=add.disabled?'En tu selección':'Añadir a mi selección';$('#product-dialog').showModal();}
 function change(id,delta){const p=byId.get(id);if(!p||p.status==='archivo')return;const q=Math.min(p.max,Math.max(0,(cart[id]||0)+delta));if(q)cart[id]=q;else delete cart[id];persist();renderCart();}
 function renderCart(){const out=$('#cart-items');out.replaceChildren();let total=0;for(const [id,q] of Object.entries(cart)){const p=byId.get(id);if(!p)continue;total+=p.price*q;const line=el('div','cart-line');const img=el('img');img.src=p.images[0].src;img.alt=p.title;const d=el('div');d.append(el('strong','',p.title),el('small','',fmt.format(p.price)+(p.variant?' · '+p.variant:'')));const qty=el('div','qty');const minus=el('button','','−');minus.type='button';minus.setAttribute('aria-label','Reducir cantidad de '+p.title);minus.onclick=()=>change(id,-1);const plus=el('button','','+');plus.type='button';plus.setAttribute('aria-label','Aumentar cantidad de '+p.title);plus.disabled=q>=p.max;plus.onclick=()=>change(id,1);qty.append(minus,el('span','',String(q)),plus);d.append(qty);const right=el('div');right.append(el('strong','',fmt.format(p.price*q)));const remove=el('button','remove','Quitar');remove.type='button';remove.onclick=()=>change(id,-q);right.append(remove);line.append(img,d,right);out.append(line);}
-const empty=!Object.keys(cart).length;$('#checkout').hidden=empty;$('#subtotal').textContent=fmt.format(total);if(empty)out.append(el('p','empty','Aún no has seleccionado ninguna obra.'));}
+const empty=!Object.keys(cart).length;$('#checkout').hidden=empty;$('#subtotal').textContent=fmt.format(total);if(empty)out.append(el('p','empty','Aún no has seleccionado ninguna obra.'));renderShipping();}
+function shippingForCart(){
+  const zone=$('#shipping-zone').value;
+  const items=Object.entries(cart).map(([id,quantity])=>({product:byId.get(id),quantity})).filter(x=>x.product);
+  return window.OBSCURA_SHIPPING.estimate(items,zone);
+}
+function renderShipping(){
+  const api=window.OBSCURA_SHIPPING, zone=$('#shipping-zone').value, q=shippingForCart();
+  const total=Object.entries(cart).reduce((sum,[id,n])=>sum+Math.round(byId.get(id).price*100)*n,0);
+  const result=$('#shipping-estimate'), detail=$('#shipping-detail'), row=$('#estimated-total-row');
+  if(!q||!q.complete){
+    row.hidden=true;result.textContent=zone?'Presupuesto personalizado':'Por calcular';
+    detail.textContent=zone?'Confirmaremos el importe con Correos para este destino o tipo de obra antes del pago.':'Elige tu destino para calcular el intervalo de precio.';
+    return;
+  }
+  result.textContent=api.range(q.lo,q.hi);
+  $('#estimated-total').textContent=api.range(total+q.lo,total+q.hi);
+  row.hidden=false;
+  detail.textContent=q.parcels.map(p=>p.count+' × '+p.label+' ('+(p.lo===1?'hasta 5':p.lo+'–'+p.hi)+' kg estimados por bulto; embalaje incluido como estimación)').join(' · ')+'. Se confirmará con las medidas y el peso reales.';
+}
 function requestText(){const method=$('#request-form').querySelector('input[name=payment]:checked').value;let total=0;const items=Object.entries(cart).map(([id,q])=>{const p=byId.get(id);total+=p.price*q;return q+' × '+p.title+(p.variant?' ('+p.variant+')':'')+' — '+fmt.format(p.price*q);});
-return ['Hola, OBSCURA CORPORATION:','','Quisiera consultar disponibilidad y solicitar este pedido:','',''+items.join('\n'),'','Subtotal de catálogo: '+fmt.format(total)+' (impuestos aplicables incluidos; envío aparte).','Método de pago preferido: '+method,'Destino: '+($('#destination').value.trim()||'Por confirmar'),'Observaciones: '+($('#message').value.trim()||'Ninguna'),'','Gracias.'].join('\n');}
+const q=shippingForCart(), ship=q&&q.complete?window.OBSCURA_SHIPPING.range(q.lo,q.hi)+' (orientativo; por confirmar)':'Presupuesto personalizado';
+return ['Hola, OBSCURA CORPORATION:','','Quisiera consultar disponibilidad y solicitar este pedido:','',''+items.join('\n'),'','Subtotal de catálogo: '+fmt.format(total)+' (impuestos aplicables incluidos; envío aparte).','Envío y embalaje (Correos): '+ship,'Zona de envío: '+$('#shipping-zone').selectedOptions[0].textContent,'Método de pago preferido: '+method,'Destino: '+($('#destination').value.trim()||'Por confirmar'),'Observaciones: '+($('#message').value.trim()||'Ninguna'),'','Gracias.'].join('\n');}
 $('#categories').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(b)setFilter(b.dataset.filter);});$('#search').addEventListener('input',render);
 $('#cart-open').onclick=()=>{renderCart();$('#cart-dialog').showModal();};$('#add').onclick=()=>{if(current){change(current.id,1);$('#product-dialog').close();$('#cart-dialog').showModal();}};
 for(const d of document.querySelectorAll('dialog')){d.querySelector('.close').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});}
-$('#request-form').onsubmit=e=>{e.preventDefault();if(!Object.keys(cart).length)return;const url='mailto:mmmartineznacho@gmail.com?subject='+encodeURIComponent('Solicitud de pedido — OBSCURA CORPORATION')+'&body='+encodeURIComponent(requestText());location.href=url;};
+$('#request-form').onsubmit=e=>{e.preventDefault();return;const url='mailto:mmmartineznacho@gmail.com?subject='+encodeURIComponent('Solicitud de pedido — OBSCURA CORPORATION')+'&body='+encodeURIComponent(requestText());location.href=url;};
 $('#copy-order').onclick=async()=>{try{await navigator.clipboard.writeText(requestText());$('#copy-status').textContent='Pedido copiado. Envíalo a mmmartineznacho@gmail.com.';}catch{$('#copy-status').textContent='No se pudo copiar. Utiliza el botón de correo.';}};
+$('#shipping-zone').addEventListener('change',renderShipping);
 persist();render();renderCart();
